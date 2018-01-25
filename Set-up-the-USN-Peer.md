@@ -4,16 +4,26 @@ This Page describes, how to set up the raspberry pi, which acts as access-contro
 
 In order to use the USN-Peer as Access-control for multiple devices, you need to meet these requirements:
 
-- a raspberry pi Model B+ (including a 5V Powersupply)
+- a raspberry pi Model B+ (including a 5V Power supply)
 - SD-Card min. 8GB
 - available Wifi-Network with Internet Access
 - Hardware you want to control, which is supported by HomeAssistant (Please check here if your device is supported : 
 
 ## Step 1: Preparing the Firmware
 
-First, Download the our prepared Firmware using from [here](https://mvp.slock.it/download/usn-image-raspian.zip)
+First, Download our prepared Firmware using from [HERE](https://mvp.slock.it/download/usn-image-raspian.zip)
 
-This Image is about 1.3GB and will be updated on a regulare basis. After downloading the zip-file, you should unpack it
+This Image is about 1.3GB and will be updated on a regular basis. To uncompress the archive, a unzip tool is required. 
 
+### Step 2: Writing the image to the SD card
 
-### Step 2
+You will need to use an image writing tool to install the image you have downloaded on your SD card.
+
+Etcher is a graphical SD card writing tool that works on Mac OS, Linux and Windows, and is the easiest option for most users. Etcher also supports writing images directly from the zip file, without any unzipping required. To write your image with Etcher:
+
+- Download [Etcher](https://etcher.io/) and install it.
+- Connect an SD card reader with the SD card inside.
+- Open Etcher and select from your hard drive the Raspberry Pi `.img` or  `.zip` file you wish to write to the SD card.
+- Select the SD card you wish to write your image to.
+- Review your selections and click 'Flash!' to begin writing data to the SD card.
+ 

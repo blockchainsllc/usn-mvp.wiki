@@ -2,4 +2,4 @@
 
 Explore the list to the right or directly search a topic of your interest in the search bar.
 
-_Attention: This wiki is for the USN Alpha Tester Program. Alpha testers will receive access to the mobile app. If you are using a public release of the USN App please refer to the correct wiki._
+**_Attention: This wiki is for the USN Alpha Tester Program. Alpha testers will receive access to the mobile app. If you are using a public release of the USN App please refer to the correct wiki._**

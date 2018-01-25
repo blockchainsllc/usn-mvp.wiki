@@ -11,7 +11,7 @@ In order to use the USN-Peer as Access-control for multiple devices, you need to
 
 ## Step 1: Preparing the Firmware
 
-First, Download our prepared Firmware using from [HERE](https://mvp.slock.it/download/usn-image-raspian.zip)
+First, Download our prepared Firmware from [HERE](https://mvp.slock.it/download/usn-image-raspian.zip)
 
 This Image is about 1.3GB and will be updated on a regular basis. To uncompress the archive, a unzip tool is required. 
 

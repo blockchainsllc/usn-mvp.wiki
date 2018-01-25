@@ -27,3 +27,8 @@ Etcher is a graphical SD card writing tool that works on Mac OS, Linux and Windo
 - Select the SD card you wish to write your image to.
 - Review your selections and click 'Flash!' to begin writing data to the SD card.
  
+For more advanced control of this process, see our system-specific guides:
+
+- [Linux](https://github.com/raspberrypi/documentation/blob/master/installation/installing-images/linux.md)
+- [Mac OS](https://github.com/raspberrypi/documentation/blob/master/installation/installing-images/mac.md)
+- [Windows](https://github.com/raspberrypi/documentation/blob/master/installation/installing-images/windows.md)

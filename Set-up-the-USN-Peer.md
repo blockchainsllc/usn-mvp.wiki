@@ -32,3 +32,12 @@ For more advanced control of this process, see our system-specific guides:
 - [Linux](https://github.com/raspberrypi/documentation/blob/master/installation/installing-images/linux.md)
 - [Mac OS](https://github.com/raspberrypi/documentation/blob/master/installation/installing-images/mac.md)
 - [Windows](https://github.com/raspberrypi/documentation/blob/master/installation/installing-images/windows.md)
+
+## Step 3 : Configuring the WIFI
+
+With the firmware on the SD card you can now put in the sd card and start the raspberry. Since there is no wifi-configuration yet, the raspberry will open up a hotspot called `USNPeer`.
+
+Now it's time to use your smartphone in order to run through the set up wizard.
+
+- Go to `Sharing > Access > + `. by clicking on the `+`- Icon you will be asked to choose the kind of Access-Control.  Select the `The Peer` !
+- in case you have created multiple accounts, you will now be asked to select one, which will be the owner of the device and can be used to change configuration later.

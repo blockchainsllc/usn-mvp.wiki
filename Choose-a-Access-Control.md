@@ -30,4 +30,4 @@ working:
 - [NUKI](https://nuki.io/)
 
 Planned:
-- [TP-Link] (http://www.tp-link.com/en/products/details/cat-5258_HS110.html)
+- [TP-Link](http://www.tp-link.com/en/products/details/cat-5258_HS110.html)

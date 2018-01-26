@@ -1,8 +1,9 @@
-The USN is decentralized sharing plat form, which is based on smart contracts running on a ethereum blockchain. But in order to actual enforce these contracts,  access-control-component is needed. 
-We, as slock.it are offering 2 different kind of Access control:
+The USN is decentralized sharing platform is based on smart contracts running on an ethereum blockchain. To enforce these contracts some access-control component is needed. 
+We, as slock.it, offer 2 different kinds of access-control:
 
-## 1. The Peer 
-In the MVP the Peer is a raspberry pi, with a firmware provided by us. (downloadable [here](https://mvp.slock.it/download/usn-image-raspian.zip) ). This firmware provides 3 components: 
+## 1. The Slock Pi 
+It is a raspberry pi version 3, with a firmware provided by us. [Download it here.](https://mvp.slock.it/download/usn-image-raspian.zip) 
+This firmware provides 3 components: 
 - a client node (parity) in order to connect to the ethereum blockchain.
 - a Home Automation System (HAS), for accessing IOT-Devices
 - a USN-Access-Control, which is managing Bookings and handles and executes the messages from the network.
@@ -24,7 +25,7 @@ For Power switches, please check this [List](https://home-assistant.io/component
 ### 2. The Cloud
 Since a lot of manufactures of smart devices are already offering cloud-based access control, we decided to also offer a solution, where no extra hardware (raspberry pi) is needed. 
 
-OUr current Cloud-Solution starts with NUKI as smart-lock-provider, but we are planing to onboard other providers within the next weeks:
+Our current Cloud-Solution starts with NUKI as smart-lock-provider, but we are planning to onboard other providers within the next weeks:
 
 working:
 - [NUKI](https://nuki.io/)

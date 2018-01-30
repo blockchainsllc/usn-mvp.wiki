@@ -8,6 +8,8 @@
 
 [2. How it works](https://github.com/slockit/usn-mvp/wiki/2.-Import-or-create-a-Wallet)
 
+[3. Roadmap](RoadMap)
+
 # **F.A.Q.** 
 [1. App](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)
 

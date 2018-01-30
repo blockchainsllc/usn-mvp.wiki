@@ -2,7 +2,7 @@ This Page describes, how to set up the raspberry pi, which acts as access-contro
 
 ## Requirements
 
-In order to use the USN-Peer as Access-control for multiple devices, you need to meet these requirements:
+In order to use the Slock.it Pi as Access-control for multiple devices, you need to meet these requirements:
 
 - a raspberry pi Model B+ (including a 5V Power supply)
 - SD-Card min. 8GB

@@ -42,4 +42,4 @@ Now it's time to use your smartphone in order to run through the set up wizard.
 - Go to `Sharing > Access > + `. by clicking on the `+`- Icon you will be asked to choose the kind of Access-Control.  Select the `The Peer` !
 - in case you have created multiple accounts, you will now be asked to select one, which will be the owner of the device and can be used to change configuration later.
 
-[![Alt text](https://img.youtube.com/vi/RyxMVld4pC4/0.jpg)](https://www.youtube.com/watch?v=RyxMVld4pC4)
+[![set up raspberry](https://img.youtube.com/vi/RyxMVld4pC4/0.jpg)](https://www.youtube.com/watch?v=RyxMVld4pC4)

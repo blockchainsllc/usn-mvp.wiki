@@ -14,21 +14,20 @@ After setting up your smart plug, it must appear listed on the welcome screen of
 1. Open the Kasa app on the mobile that has the smart plug set up.
 2. Select the installed smart plug in the welcome screen.
 3. On the device's information screen click on the cog in the top right corner.
-![step 1](https://github.com/slockit/usn-mvp/blob/master/images/hs100-1.png)
 4. Disable the "Remote Control" option.
-![step 2](https://github.com/slockit/usn-mvp/blob/master/images/hs100-2.png)![step 3](https://github.com/slockit/usn-mvp/blob/master/images/hs100-3.png)
 5. Check if the message "Local Wi-Fi control only" is showing on the previous screen.
-![step 4](https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png)
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-1.png" width="220">
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-3.png" width="220">
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-2.png" width="220">
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png" width="220">
 
 ### Configuring Home Assistant
 1. Open the Slock.it app on the mobile that has the smart plug set up.
 2. Select the installed smart plug in the welcome screen.
 3. On the device's information screen click on the cog in the top right corner.
-![step 1](https://github.com/slockit/usn-mvp/blob/master/images/hs100-1.png)
 4. Disable the "Remote Control" option.
-![step 2](https://github.com/slockit/usn-mvp/blob/master/images/hs100-2.png)![step 3](https://github.com/slockit/usn-mvp/blob/master/images/hs100-3.png)
 5. Check if the message "Local Wi-Fi control only" is showing on the previous screen.
-![step 4](https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png)
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png" width="200">
 
 ***
 

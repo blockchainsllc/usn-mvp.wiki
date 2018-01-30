@@ -1,7 +1,7 @@
 # **First Steps**
-[qwe](qwe)
+[1. Get-the-app](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)
 
-[asd](qwe)
+[2. Import or create a Wallet](https://github.com/slockit/usn-mvp/wiki/2.-Import-or-create-a-Wallet)
 
 [zxc](qwe)
 

@@ -1,4 +1,3 @@
-# Introduction
 The [TP-Link HS100 Smart Plug](http://www.tp-link.com/us/products/details/cat-5516_HS100.html) is fairly simple to use and install. It and can be used with the Slock.it app both via the [Slock.it Pi](slock.it-pi) or the [Slock.it cloud](slock.it-cloud).
 Other supported but not tested models are:
 - HS100

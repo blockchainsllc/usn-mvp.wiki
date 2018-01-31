@@ -5,7 +5,7 @@
 
 [3. Rent a slock](Rent-a-slock)
 
-[4. Register a slock](Register-a-slock)
+[4. Register a slock](Share-your-slocks)
 
 [5. Choose a access control](Choose-a-Access-Control)
 

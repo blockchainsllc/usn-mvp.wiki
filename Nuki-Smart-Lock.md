@@ -9,6 +9,6 @@ The Nuki smart lock is fully supported by the Slock.it App once it is connected 
 Please refer to the [official web site](https://nuki.io/en/support/smart-lock/) for installation instructions.
 
 ## Configuring the Nuki Smart Lock
-Check the [instructions on youtube](https://www.youtube.com/watch?v=w9Aym1EWsbI)](https://www.youtube.com/watch?v=w9Aym1EWsbI) for how to configure the Nuki Smart Lock using the Nuki app.
+Check the [instructions on youtube](https://www.youtube.com/watch?v=w9Aym1EWsbI) for how to configure the Nuki Smart Lock using the Nuki app.
 
 

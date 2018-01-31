@@ -4,7 +4,7 @@ If you want to share your slock in the Slock.it Test Sharing Economy
 - To connect your Nuki smart door lock, please follow the following instructions in the Slock.it app: Simon to add
 To connect any other smart thing compatible with [home-assistant.io](https://home-assistant.io/components/), please go to Step 3
 - Set up your personal physical blockchain connector:
-Download the Slock.it image for your Raspberry PI 4 here: `**Simon link to add**`
+Download the Slock.it image for your Raspberry PI 3 here: `**Simon link to add**`
 Install the Slock.it image on your Raspberry PI. For installation, please follow the instructions in this video: Simon link to add
 
 2) What do they need to do then? How to connect a smart thing with Slock.it?

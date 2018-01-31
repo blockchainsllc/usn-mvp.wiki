@@ -8,7 +8,7 @@ This firmware provides 3 components:
 - a Home Automation System (HAS), for accessing IOT-Devices
 - a USN-Access-Control, which is managing Bookings and handles and executes the messages from the network.
 
-This raspberry PI will then be 100% decentralized and not rely on any server. In order to set up this peer, please follow [these steps](./Set-up-the-USN-Peer).
+This raspberry PI will then be 100% decentralized and not rely on any server. In order to set up this peer, please follow [these steps](./Set-up-the-Slock.it-Pi).
 
 The current image includes homeassistant as HAS, which support the following devices:
 

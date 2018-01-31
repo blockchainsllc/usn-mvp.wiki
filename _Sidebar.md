@@ -19,11 +19,12 @@
 
 
 # **Technical Details**
-[1. Accessing the smart contracts](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)
 
-[2. How it works](Architecture)
+[Architecture](Architecture)
 
-[3. Roadmap](Road-Map)
+[Accessing the smart contracts](Accessing-smart-contracts)
+
+[Roadmap](Road-Map)
 
 # **F.A.Q.** 
 [1. App](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)

@@ -42,5 +42,3 @@ Follow the guide or directly search a topic of your interest in the **Pages** se
 [Slack](https://slockit-community.slack.com)
 
 [Glossary](Glossary)
-
-

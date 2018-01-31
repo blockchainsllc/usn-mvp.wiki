@@ -1,4 +1,3 @@
-# Nuki Smart Lock
 The Nuki smart lock is fully supported by the Slock.it App once it is connected to the Nuki Bridge that allows the remote control of the lock.
 
 ## Requirements

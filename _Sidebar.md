@@ -1,7 +1,9 @@
 # **First Steps**
-[1. Get-the-app](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)
+[1. Get-the-app](1.-Get-the-app)
 
-[2. Import or create a Wallet](https://github.com/slockit/usn-mvp/wiki/2.-Import-or-create-a-Wallet)
+[2. Import or create a Wallet](2.-Import-or-create-a-Wallet)
+
+[3. Rent a slock](Rent-a-slock)
 
 # **Technical Details**
 [1. Accessing the smart contracts](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)

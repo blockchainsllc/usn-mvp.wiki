@@ -3,7 +3,7 @@ Access to the app is limited right now and our team will invite each one of the 
 
 ## Installation
 
-### IOS
+### iPhone
 * [Send us an email](mailto:mvp@slock.it) with the Apple ID email address that is being used in your mobile to mvp@slock.it.
 * Wait for our email invite.
 * Download [Testflight](https://itunes.apple.com/de/app/testflighttps://github.com/slockit/usn-mvp/wiki/1.-Get-the-app/_editht/id899247664?mt=8) in the App Store.

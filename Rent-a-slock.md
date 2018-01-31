@@ -1,0 +1,1 @@
+Renting a slock is easy once you have created a account with balance. 

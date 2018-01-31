@@ -1,6 +1,6 @@
 ### Where can I get the app?
 
-Ask arda, or better register (here)[https://docs.google.com/forms/d/e/1FAIpQLScnsMrduVaImF1g9nRMkTnkO4svTbVKY_a-6FV71bdTF_0_UQ/viewform] 
+Ask arda, or better register [here](https://docs.google.com/forms/d/e/1FAIpQLScnsMrduVaImF1g9nRMkTnkO4svTbVKY_a-6FV71bdTF_0_UQ/viewform)
 
 ### Are the sources public?
 

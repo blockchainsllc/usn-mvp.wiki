@@ -1,16 +1,22 @@
 # Introduction
 The [TP-Link HS100 Smart Plug](http://www.tp-link.com/us/products/details/cat-5516_HS100.html) is fairly simple to use and install. It and can be used with the Slock.it app both via the [Slock.it Pi](slock.it-pi) or the [Slock.it cloud](slock.it-cloud).
+Other supported but not tested models are:
+- HS100
+- HS105
+- HS110
+- HS200
 
 ## Kasa app
-Follow the instructions in the device's user's manual to set it up. By the time that this article was written the Kasa app was required to configure the smart plug. If this is not the case anymore please add a comment or write an [issue](https://github.com/slockit/usn-mvp/issues) in this repository.
+The Kasa app is, by the time that this article was written, required to configure the smart plug. Follow the instructions in the device's user's manual to set it up. If this is not the case anymore please add a comment or write an [issue](https://github.com/slockit/usn-mvp/issues) in this repository.
 
 ***
 
 ## Slock.it Pi
+This step requires that the Slock.it Pi is [running and set up](https://github.com/slockit/usn-mvp/wiki/Set-up-the-Slock.it-Pi). It also requires that the TP-Link HS100 Smart Plug is connected and set up following the user's manual.
 After setting up your smart plug, it must appear listed on the welcome screen of the [Kasa app](kasa-app).
+For more components check [home-assistant components](https://home-assistant.io/components) list.
 
-
-### Enabling the local network access
+### 1. Enable the local network access in the HS100
 1. Open the Kasa app on the mobile that has the smart plug set up.
 2. Select the installed smart plug in the welcome screen.
 3. On the device's information screen click on the cog in the top right corner.
@@ -21,14 +27,12 @@ After setting up your smart plug, it must appear listed on the welcome screen of
 <img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-2.png" width="220">
 <img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png" width="220">
 
-### Configuring Home Assistant
-1. Open the Slock.it app on the mobile that has the smart plug set up.
-2. Select the installed smart plug in the welcome screen.
-3. On the device's information screen click on the cog in the top right corner.
-4. Disable the "Remote Control" option.
-5. Check if the message "Local Wi-Fi control only" is showing on the previous screen.
-<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png" width="200">
+### 2. Share an asset using the HS100
+1. On the Slock.it app open the menu on the top left corner and click on the "Sharing" option.
+2. Select Slock.it Pi in the list.
+3. Add a new device and select TP-Link Switch from the list.
 
 ***
 
 ## Slock.it Cloud
+Coming soon.

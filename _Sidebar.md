@@ -1,5 +1,5 @@
 # **First Steps**
-[1. Get-the-app](Get-the-app)
+[1. Get the Slock.it app](Get-the-app)
 
 [2. Import or create a Wallet](Import-or-create-a-Wallet)
 

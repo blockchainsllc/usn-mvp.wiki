@@ -10,10 +10,10 @@ Don't panic, and don't forget to bring your towel.
 ## Creating a new wallet
 Follow through the Slock.it app creation flow, set a [strong but recallable password](https://xkcd.com/936/), and after you finish it make a backup of it by printing **both keys**, noting them down in a secret place or using a password management tool.
 
-A wallet in the Slock.it app [looks like this](#wallet-in-the-slock.it-app).
+A wallet in the Slock.it app [looks like this](#how-it-looks-like).
 
 ## Importing an existing wallet
 Follow through the Slock.it app wallet import flow, in case it fails to import please write an [issue](https://github.com/slockit/usn-mvp/issues) in this repository or contact us in our [Slock.it slack](slockit-community.slack.com).
 
-## Wallet in the Slock.it app
+## How it looks like
 <img src="https://github.com/slockit/usn-mvp/blob/develop/images/wallet-1.png" width="300">

@@ -4,7 +4,7 @@ Version : 0.1 (alpha) - This Document is subject to future changes and will most
 
 The USN is a decentralized network based on blockchain technology. Every Device has exactly one resolveable set of rules and conditions, which are defined as part of a smart contract in the ethereum blockchain. 
 
-![](https://raw.githubusercontent.com/slockit/usn-mvp/master/images/Technical%20Architecture.png)
+![Alt text](https://download.slock.it/private/architecture2.svg)
 
 This Contract is used to enforce them by access control acting as Gateway and enables control over a device. This software is connected with its contract on the chain and verify any requests by executing the incoming messages and state-changes in the contract. 
 

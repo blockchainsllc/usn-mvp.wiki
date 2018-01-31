@@ -21,10 +21,10 @@ For more components check [home-assistant components](https://home-assistant.io/
 3. On the device's information screen click on the cog in the top right corner.
 4. Disable the "Remote Control" option.
 5. Check if the message "Local Wi-Fi control only" is showing on the previous screen.
-<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-1.png" width="220">
-<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-3.png" width="220">
-<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-2.png" width="220">
-<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png" width="220">
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-1.png" width="200">
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-3.png" width="200">
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-2.png" width="200">
+<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png" width="200">
 
 ### 2. Share an asset using the HS100
 1. Go to the menu button in top left corner of the Slock.it app.

@@ -99,26 +99,26 @@ There are 2 kind of features, which can be used for a contract:
 
 | Interface  | Hash  | Description  |
 |---|---|---|
-| [AccessSupport](contracts/features/AccessSupport.sol)  | 0xd1559fbc | basic function to support AccessControl to a device |
-| [BlacklistSupport](contracts/features/BlacklistSupport.sol) | 0xa3fb4905 | manages a blacklist for a device |
-| [DependendAccessSupport](contracts/features/DependendAccessSupport.sol)  | 0x83b8c330 | Enables access to a device depending on access tp a a second or group (packaging access) |
-| [DepositSupport](contracts/features/DepositSupport.sol) | 0xd8533f34 | Allows owner to require a deposit, which can be withdrawn later with a optional dispute management |
-| [DiscountSupport](contracts/features/DiscountSupport.sol)  | 0xbe4adbf9 | Enables Rules in order to set discounts on the price dependend on time or users |
-| [GroupedSupport](contracts/features/GroupedSupport.sol) | 0xd63efd21 | Allows One set of rules for a given number of devices |
-| [IdentitySupport](contracts/features/IdentitySupport.sol)  | 0xf9378cb2 | Allows or identifyable users to rent the device |
-| [MetaSupport](contracts/features/MetaSupport.sol)  | 0xfb4ca7b3 | enables additional metadata based on IPFS/Swarm or other resources |
-| [MultisigSupport](contracts/features/MultisigSupport.sol)  | 0x7a26de3a | resolves Multigs to give access to each key-holder |
-| [OffChainSupport](contracts/features/OffChainSupport.sol)  | 0x3d8a1e6b | offers function to verify access and rent for a state managed outside of the contract |
-| [OwnerSupport](contracts/features/OwnerSupport.sol)  | 0xb4762fab | assigns a owner per device |
-| [RemoteFeatureSupport](contracts/features/RemoteFeatureSupport.sol)  | 0xaf568c9b | supports adding or removing features, which are implemented in its own contract, to a existing contract |
-| [RentForSupport](contracts/features/RentForSupport.sol)  | 0xbf89d2ac | allows users to seperate the payer from the user and also book in the future |
-| [RentingSupport](contracts/features/RentingSupport.sol)  | 0xb2a80dea | allows basic renting of a device (rent/return) |
-| [StateChannelSupport](contracts/features/StateChannelSupport.sol)  | 0x5fa3718b | support for StateChannels |
-| [TimeRangeSupport](contracts/features/TimeRangeSupport.sol)  | 0x51533fb7 | defines a minimal and maximal renting time |
-| [TokenSupport](contracts/features/TokenSupport.sol)  | 0xe1cae6fe | allows the owner to accept multiple tokens and manages the pricecalculation through exchanges |
-| [VerifiedDeviceSupport](contracts/features/VerifiedDeviceSupport.sol)  | 0xa3951baf | Registry for devices and their public address in order to verify the author or messages from them |
-| [WeekCalendarSupport](contracts/features/WeekCalendarSupport.sol)  | 0xa7f26b04 | Allows the owner set time within a Week where the device should accessable |
-| [WhitelistSupport](contracts/features/WhitelistSupport.sol)  | 0xd63efd09 | Manage direct access to a device based on a whitelist |
+| [AccessSupport](../blob/develop/contracts/features/AccessSupport.sol)  | 0xd1559fbc | basic function to support AccessControl to a device |
+| [BlacklistSupport](../blob/develop/contracts/features/BlacklistSupport.sol) | 0xa3fb4905 | manages a blacklist for a device |
+| [DependendAccessSupport](../blob/develop/contracts/features/DependendAccessSupport.sol)  | 0x83b8c330 | Enables access to a device depending on access tp a a second or group (packaging access) |
+| [DepositSupport](../blob/develop/contracts/features/DepositSupport.sol) | 0xd8533f34 | Allows owner to require a deposit, which can be withdrawn later with a optional dispute management |
+| [DiscountSupport](../blob/develop/contracts/features/DiscountSupport.sol)  | 0xbe4adbf9 | Enables Rules in order to set discounts on the price dependend on time or users |
+| [GroupedSupport](../blob/develop/contracts/features/GroupedSupport.sol) | 0xd63efd21 | Allows One set of rules for a given number of devices |
+| [IdentitySupport](../blob/develop/contracts/features/IdentitySupport.sol)  | 0xf9378cb2 | Allows or identifyable users to rent the device |
+| [MetaSupport](../blob/develop/contracts/features/MetaSupport.sol)  | 0xfb4ca7b3 | enables additional metadata based on IPFS/Swarm or other resources |
+| [MultisigSupport](../blob/develop/contracts/features/MultisigSupport.sol)  | 0x7a26de3a | resolves Multigs to give access to each key-holder |
+| [OffChainSupport](../blob/develop/contracts/features/OffChainSupport.sol)  | 0x3d8a1e6b | offers function to verify access and rent for a state managed outside of the contract |
+| [OwnerSupport](../blob/develop/contracts/features/OwnerSupport.sol)  | 0xb4762fab | assigns a owner per device |
+| [RemoteFeatureSupport](../blob/develop/contracts/features/RemoteFeatureSupport.sol)  | 0xaf568c9b | supports adding or removing features, which are implemented in its own contract, to a existing contract |
+| [RentForSupport](../blob/develop/contracts/features/RentForSupport.sol)  | 0xbf89d2ac | allows users to seperate the payer from the user and also book in the future |
+| [RentingSupport](../blob/develop/contracts/features/RentingSupport.sol)  | 0xb2a80dea | allows basic renting of a device (rent/return) |
+| [StateChannelSupport](../blob/develop/contracts/features/StateChannelSupport.sol)  | 0x5fa3718b | support for StateChannels |
+| [TimeRangeSupport](../blob/develop/contracts/features/TimeRangeSupport.sol)  | 0x51533fb7 | defines a minimal and maximal renting time |
+| [TokenSupport](../blob/develop/contracts/features/TokenSupport.sol)  | 0xe1cae6fe | allows the owner to accept multiple tokens and manages the pricecalculation through exchanges |
+| [VerifiedDeviceSupport](../blob/develop/contracts/features/VerifiedDeviceSupport.sol)  | 0xa3951baf | Registry for devices and their public address in order to verify the author or messages from them |
+| [WeekCalendarSupport](../blob/develop/contracts/features/WeekCalendarSupport.sol)  | 0xa7f26b04 | Allows the owner set time within a Week where the device should accessable |
+| [WhitelistSupport](../blob/develop/contracts/features/WhitelistSupport.sol)  | 0xd63efd09 | Manage direct access to a device based on a whitelist |
 
 
 ## Discovery

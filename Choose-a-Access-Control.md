@@ -1,7 +1,7 @@
 The USN is decentralized sharing platform is based on smart contracts running on an ethereum blockchain. To enforce these contracts some access-control component is needed. 
 We, as slock.it, offer 2 different kinds of access-control:
 
-## 1. The Slock Pi 
+## 1. The Slock.it Pi 
 It is a raspberry pi version 3, with a firmware provided by us. [Download it here.](https://mvp.slock.it/download/usn-image-raspian.zip) 
 This firmware provides 3 components: 
 - a client node (parity) in order to connect to the ethereum blockchain.

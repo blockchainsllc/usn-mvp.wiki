@@ -1,7 +1,7 @@
 # **First Steps**
-[1. Get-the-app](1.-Get-the-app)
+[1. Get-the-app](Get-the-app)
 
-[2. Import or create a Wallet](2.-Import-or-create-a-Wallet)
+[2. Import or create a Wallet](Import-or-create-a-Wallet)
 
 [3. Rent a slock](Rent-a-slock)
 

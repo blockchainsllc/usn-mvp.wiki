@@ -28,7 +28,7 @@ For more components check [home-assistant components](https://home-assistant.io/
 <img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-4.png" width="220">
 
 ### 2. Share an asset using the HS100
-1. Go to the menu button in top left corner of the Slock.it app and
+1. Go to the menu button in top left corner of the Slock.it app.
 2. Select "Sharing" option in the app menu.
 3. Select Slock.it Pi in the list.
 4. Add a new device and select TP-Link Switch from the list.

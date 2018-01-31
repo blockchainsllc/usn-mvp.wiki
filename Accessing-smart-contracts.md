@@ -1,0 +1,3 @@
+For the MVP all contracts are deployed on the ethereum kovan-testnet. 
+
+TODO add addresses and ABI here...

@@ -11,14 +11,15 @@ Follow the guide or directly search a topic of your interest in the **Pages** se
 
 [4. Register a slock](Share-your-slocks)
 
-[5. Choose a access control](Choose-a-Access-Control)
+[5. Choose an access control model](Choose-an-access-control-model)
 
-- [Slock.it Pi setup](Set-up-the-Slock.it-Pi)
-- [Slock.it Cloud setup](Set-up-the-Slock.it-Cloud)
+- [Slock.it Pi](Set-up-the-Slock.it-Pi)
+- [Slock.it Cloud](Set-up-the-Slock.it-Cloud)
 
-[6. Set up the hardware](Set-up-hardware)
+[6. Hardware setup](Set-up-hardware)
 
 - [Nuki Smart Lock](Nuki-Smart-Lock)
+- [Lockitron](Lockitron)
 - [TP-Link Smart Plug](TP-Link-Smart-Plugs-Setup)
 
 
@@ -38,7 +39,7 @@ Follow the guide or directly search a topic of your interest in the **Pages** se
 
 [Reporting Bugs and Features](https://github.com/slockit/usn-mvp/issues)
 
-[Slack](https://slockit-community.slack.com/messages)
+[Slack](https://slockit-community.slack.com)
 
 [Glossary](Glossary)
 

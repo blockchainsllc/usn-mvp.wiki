@@ -21,7 +21,7 @@
 # **Technical Details**
 [1. Accessing the smart contracts](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)
 
-[2. How it works](https://github.com/slockit/usn-mvp/wiki/2.-Import-or-create-a-Wallet)
+[2. How it works](Architecture)
 
 [3. Roadmap](Road-Map)
 

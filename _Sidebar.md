@@ -26,13 +26,14 @@
 
 [Roadmap](Road-Map)
 
-# **F.A.Q.** 
-[1. App](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)
+# **Support** 
 
-[2. Pi](https://github.com/slockit/usn-mvp/wiki/2.-Import-or-create-a-Wallet)
+[F.A.Q.](FAQ)
 
-[3. SmartLocks](https://github.com/slockit/usn-mvp/wiki/2.-Import-or-create-a-Wallet)
+[Troubleshooting](Troubleshooting)
 
-[4. Troubleshooting](https://github.com/slockit/usn-mvp/wiki/2.-Import-or-create-a-Wallet)
+[Reporting Bugs and Features](https://github.com/slockit/usn-mvp/issues)
 
-[**Glossary**](Glossary)
+[Slack](https://slockit-community.slack.com/messages)
+
+[Glossary](Glossary)

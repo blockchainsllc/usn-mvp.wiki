@@ -29,6 +29,4 @@ Our current Cloud-Solution starts with NUKI as smart-lock-provider, but we are p
 
 working:
 - [NUKI](https://nuki.io/)
-
-Planned:
 - [TP-Link](http://www.tp-link.com/en/products/details/cat-5258_HS110.html)

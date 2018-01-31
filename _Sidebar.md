@@ -9,13 +9,13 @@
 
 [5. Choose a access control](Choose-a-Access-Control)
 
-- [Set up Slock.it Pi](Set-up-the-Slock.it-Pi)
-- [Set up Slock.it Cloud](Set-up-the-Slock.it-Cloud)
+- [Slock.it Pi setup](Set-up-the-Slock.it-Pi)
+- [Slock.it Cloud setup](Set-up-the-Slock.it-Cloud)
 
 [6. Set up the hardware](Set-up-hardware)
 
-- [NUKI](Set-up-NUKI)
-- [TP-Link](TP-Link-Smart-Plugs-Setup)
+- [Nuki Smart Lock](Nuki-Smart-Lock)
+- [TP-Link Smart Plug](TP-Link-Smart-Plugs-Setup)
 
 
 # **Technical Details**

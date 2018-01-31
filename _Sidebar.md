@@ -15,7 +15,7 @@
 [6. Set up the hardware](Set-up-hardware)
 
 - [NUKI](Set-up-NUKI)
-- [TP-Link](TP-Link-HS100-Setup)
+- [TP-Link](TP-Link-Smart-Plugs-Setup)
 
 
 # **Technical Details**

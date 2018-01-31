@@ -3,7 +3,7 @@
 Follow the guide or directly search a topic of your interest in the **Pages** search bar.:arrow_right:
 
 # **First Steps**
-[1. Get-the-app](Get-the-app)
+[1. Get the app](Get-the-app)
 
 [2. Import or create a Wallet](Import-or-create-a-Wallet)
 

@@ -12,6 +12,12 @@
 - [Set up Slock.it Pi](Set-up-the-Slock.it-Pi)
 - [Set up Slock.it Cloud](Set-up-the-Slock.it-Cloud)
 
+[6. Set up the hardware](Set-up-hardware)
+
+- [NUKI](Set-up-NUKI)
+- [TP-Link](TP-Link-HS100-Setup)
+
+
 # **Technical Details**
 [1. Accessing the smart contracts](https://github.com/slockit/usn-mvp/wiki/1.-Get-the-app)
 

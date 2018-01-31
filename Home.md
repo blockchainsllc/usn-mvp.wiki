@@ -1,8 +1,6 @@
 # Welcome to the Slock.it MVP wiki!
 
-Explore the list to the right or directly search a topic of your interest in the search bar.:arrow_right:
-
-or simply start with the first-steps:
+Follow the guide or directly search a topic of your interest in the **Pages** search bar.:arrow_right:
 
 # **First Steps**
 [1. Get-the-app](Get-the-app)

@@ -10,6 +10,7 @@
 [5. Choose a access control](Choose-a-Access-Control)
 
 [5.1. Set up Slock.it Pi](Set-up-the-Slock.it-Pi)
+
 [5.2. Set up Slock.it Cloud](Set-up-the-Slock.it-Cloud)
 
 # **Technical Details**

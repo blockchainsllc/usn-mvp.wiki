@@ -1,4 +1,4 @@
-[Blockchain wallets](Wallet) hold the addresses of the accounts you own. Those accounts can contain currency and tokens, sometimes even both in the same address. Unlike a bank account, blockchain accounts are alphanumeric long words like `0xcCd81347fc26DDAb244176573268b8a92B97CF67`.
+Blockchain wallets hold the addresses of the accounts you own. Those accounts can contain currency and tokens, sometimes even both in the same address. Unlike a bank account, blockchain accounts are alphanumeric long words like `0xcCd81347fc26DDAb244176573268b8a92B97CF67`.
 
 Generally speaking, the wallet is a cryptographic key-pair, a public and private key, that can open the contents of those addresses. As the name suggests the public key can be sent to anyone like a regular bank account number. 
 

@@ -1,19 +1,18 @@
-# Welcome to the Slock.it MVP wiki!
 
 Follow the guide or directly search a topic of your interest in the **Pages** search bar.:arrow_right:
 
-# **First Steps**
+### **First Steps**
 
 [Get the Slock.it app](Get-the-app)
 
 [Import or create a Wallet](Import-or-create-a-Wallet)
 
-# **Using the Slock.it app**
+### **Using the Slock.it app**
 [Rent a slock](Rent-a-slock)
 
 [Register a slock](Share-your-slocks)
 
-# **Technical Details**
+### **Technical Details**
 
 [Architecture](Architecture)
 
@@ -21,7 +20,7 @@ Follow the guide or directly search a topic of your interest in the **Pages** se
 
 [Roadmap](Road-Map)
 
-# **Support** 
+### **Support** 
 
 [F.A.Q.](FAQ)
 

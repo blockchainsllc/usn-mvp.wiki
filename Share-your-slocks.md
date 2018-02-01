@@ -1,4 +1,6 @@
-If you want to share your slock in the Slock.it Test Sharing Economy
+The Slock.it platform enables sharing of anything that can be remotely controlled or locked. You live in a small town and the next hardware store is within a one-hour drive distance? Just put that power drill in a box with a smart padlock and tell your neighbors for an extra income. Got a drone and can write an interface so that people can book and rent it for a couple of hours or days? Got it. The possibilities are only limited by the different local contexts.
+
+# Start Sharing
 
 1) Connect your slock with the Slock.it Test Sharing Economy:
 - To connect your Nuki smart door lock, please follow the following instructions in the Slock.it app: Simon to add

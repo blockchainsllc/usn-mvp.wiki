@@ -11,4 +11,6 @@ Please refer to the [official web site](https://nuki.io/en/support/smart-lock/) 
 ## Configuring the Nuki Smart Lock
 Check the [instructions on youtube](https://www.youtube.com/watch?v=w9Aym1EWsbI) for how to configure the Nuki Smart Lock using the Nuki Smart Lock app.
 
-
+## For Slock.it Cloud
+In order to control Nuki Smart Lock via Slock.it Cloud, Nuki Web must be activated for each devices.
+Please activate Nuki Web as per [instructions](https://nuki.io/en/support/nuki-web/web-first-steps/activate-nuki-web/).

@@ -1,2 +1,0 @@
-If you want to carry out transactions in the blockchain, you will need to have a digital wallet.
-Your wallet represents your identity in the cryptoworld. It stores your private and public keys and interacts with the blockchain. It enables you to rent or book assets in Slock.it, to securely send and receive digital currency, and monitor your balance.

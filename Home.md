@@ -10,17 +10,13 @@ Follow the guide or directly search a topic of your interest in the **Pages** se
 [3. Rent a slock](Rent-a-slock)
 
 [4. Register a slock](Share-your-slocks)
-
-[5. Choose an access control model](Choose-an-access-control-model)
-
-- [Slock.it Pi](Set-up-the-Slock.it-Pi)
-- [Slock.it Cloud](Set-up-the-Slock.it-Cloud)
-
-[6. Hardware setup](Set-up-hardware)
-
-- [Nuki Smart Lock](Nuki-Smart-Lock)
-- [Lockitron](Lockitron)
-- [TP-Link Smart Plug](TP-Link-Smart-Plugs-Setup)
+  a. Select the access control model
+   - [Slock.it Pi](Set-up-the-Slock.it-Pi)
+   - [Slock.it Cloud](Set-up-the-Slock.it-Cloud)
+  b. Add a device
+   - [Nuki Smart Lock](Nuki-Smart-Lock)
+   - [Lockitron](Lockitron)
+   - [TP-Link Smart Plug](TP-Link-Smart-Plugs-Setup)
 
 
 # **Technical Details**

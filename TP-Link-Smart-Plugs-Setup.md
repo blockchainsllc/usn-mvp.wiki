@@ -35,4 +35,9 @@ For more components check [home-assistant components](https://home-assistant.io/
 ***
 
 ## Slock.it Cloud
-Coming soon.
+
+### 1. Set up TP-Link Smart Plug on Kasa app
+Please proceed ["How to connect my TP-Link Smart Plug/Switch to my home network via Kasa"](http://www.tp-link.com/us/faq-946.html) to set up the Smart Plug.
+
+### 2. Create TP-Link Cloud Account
+In order to control TP-Link Smart Plug, TP-Link Cloud Account is required. Please create an account as per [instructions](http://www.tp-link.com/us/faq-948.html).

@@ -16,11 +16,11 @@ After setting up your smart plug, it must appear listed on the welcome screen of
 For more components check [home-assistant components](https://home-assistant.io/components) list.
 
 ### 1. Enable the local network access in the HS100
-1. Open the Kasa app on the mobile that has the smart plug set up.
-2. Select the installed smart plug in the welcome screen.
-3. On the device's information screen click on the cog in the top right corner.
-4. Disable the "Remote Control" option.
-5. Check if the message "Local Wi-Fi control only" is showing on the previous screen.
+1. Open the **Kasa app** on the mobile that has the smart plug set up.
+2. Select the installed **smart plug** in the welcome screen.
+3. On the device's information screen **click on the cog** in the top right corner.
+4. Disable the **Remote Control** option.
+5. Check if the message **Local Wi-Fi control only** is showing on the previous screen.
 [<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-1.png" width="150">](https://github.com/slockit/usn-mvp/blob/master/images/hs100-1.png)
 [<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-3.png" width="150">](https://github.com/slockit/usn-mvp/blob/master/images/hs100-3.png)
 [<img src="https://github.com/slockit/usn-mvp/blob/master/images/hs100-2.png" width="150">](https://github.com/slockit/usn-mvp/blob/master/images/hs100-2.png)

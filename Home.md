@@ -10,7 +10,7 @@ Follow the guide or search a topic in **Pages**.:arrow_right:
 ### **Using the Slock.it app**
 [Rent a slock](Rent-a-slock)
 
-[Register a slock](Share-your-slocks)
+[Share your slocks](Share-your-slocks)
 
 ### **Technical Details**
 

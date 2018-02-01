@@ -12,7 +12,7 @@ The Slock.it platform enables sharing of anything that can be remotely controlle
 
 ## Choose the access control model
 
-The USN is a decentralized sharing platform that is based on smart contracts running on the ethereum blockchain. To give the platform access to the smart devices that act in the physical world, like a door lock or power switch,
+Our sharing platform is based on smart contracts running on the ethereum blockchain. To give the platform access to the smart devices that act in the physical world, like a door lock or power switch,
 it must be connected to a computer that is connected to those devices and controls the access to them.
 
 The Slock.it app supports two access control components, the decentralized model using the [Slock.it Pi](#slockit-pi) as a smart home hub and the centralized model using the [Slock.it Cloud](#slockit-cloud).

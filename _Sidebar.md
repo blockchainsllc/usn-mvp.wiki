@@ -1,19 +1,13 @@
 # **First Steps**
-[1. Get the Slock.it app](Get-the-app)
 
-[2. Import or create a Wallet](Import-or-create-a-Wallet)
+[Get the Slock.it app](Get-the-app)
 
-[3. Rent a slock](Rent-a-slock)
+[Import or create a Wallet](Import-or-create-a-Wallet)
 
-[4. Register a slock](Share-your-slocks)
-  a. Select the access control model
-   - [Slock.it Pi](Set-up-the-Slock.it-Pi)
-   - [Slock.it Cloud](Set-up-the-Slock.it-Cloud)
-  b. Add a device
-   - [Nuki Smart Lock](Nuki-Smart-Lock)
-   - [Lockitron](Lockitron)
-   - [TP-Link Smart Plug](TP-Link-Smart-Plugs-Setup)
+# **Using the Slock.it app**
+[Rent a slock](Rent-a-slock)
 
+[Register a slock](Share-your-slocks)
 
 # **Technical Details**
 

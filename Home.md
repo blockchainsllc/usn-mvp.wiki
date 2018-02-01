@@ -1,3 +1,4 @@
+**Welcome to the Slock.it MVP wiki!**
 
 Follow the guide or directly search a topic of your interest in the **Pages** search bar.:arrow_right:
 

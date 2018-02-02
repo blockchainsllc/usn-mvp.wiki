@@ -62,7 +62,7 @@ ABI:
 
 The SlockContract is just a collection of different interfaces. So the only required function will always be `supportsInterface`. But for the MVP, there are 2 kind of Contracts deployed:
 
-### Multiowner (slockbook)
+### MultiOwner (slockbook)
 
 a Multiowner contract is able to manage slocks from different owners. This way a user does not need to deploy a new contract in order to register a slock, but can use a existing contract. For the MVP we deployed such a contract and registered for the name `slockbook.usn.eth`
 

@@ -66,7 +66,7 @@ device instructions page([Nuki Smart Lock](Nuki-Smart-Lock), [TP-Link HS100](TP-
 
 **How to test controlling the device**
 
-The Cloud Access you added have to be mapped on a Slock in order to test actions(e.g, lock, unlock) of the physical device.
+The Cloud Access you added has to be mapped on a Slock in order to test actions(e.g, lock, unlock) of the physical device.
 If there is not any Slocks on "Sharing" screen, please create a Slock as steps below:
 
 [Create new Slock that assigned by Slock.it Cloud]

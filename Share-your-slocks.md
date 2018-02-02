@@ -50,3 +50,5 @@ The Slock.it cloud is still under development, we are planning to onboard other 
 Those are the devices we tested:
 - [Nuki Smart Lock](Nuki-Smart-Lock)
 - [TP-Link HS100](TP-Link-Smart-Plugs-Setup)
+
+### How to share

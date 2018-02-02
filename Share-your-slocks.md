@@ -57,15 +57,7 @@ Those are the devices we tested:
 
 ### Slock.it Cloud Setup
 
-** Create new Slock that assigned by Slock.it Cloud **
-1. Open Slock.it App and go to "Menu"=>"Sharing"=>"Sharing". 
-2. Click "+" and select "Slocks"
-3. Select a wallet account which is associated with the Slock.
-4. Select "slockbook"
-5. Choose one of properties listed on the screen, and complete the Slock creation. 
-6. Now you can see your new Slock on "Sharing" screen. 
-
-** Create new Cloud Access **
+**Create new Cloud Access**
 1. Open Slock.it App and go to "Menu"=>"Sharing"=>"Access". 
 2. Click "+" and select "Slock.it Cloud"
 3. Select a wallet account which is associated with the Slock.it Cloud.
@@ -73,8 +65,20 @@ Those are the devices we tested:
 5. Proceed the authentication process of selected provider.
 6. Now you can see your own devices on "Access" screen.
 
-** How to test controlling the device **
-Firstly the Cloud Access that added have to be mapped on a Slock in order to test actions(e.g, lock, unlock) of the added Cloud Access.
+**How to test controlling the device**
+
+The Cloud Access that added have to be mapped on a Slock in order to test actions(e.g, lock, unlock) of the added Cloud Access.
+If there is not any Slocks on "Sharing" screen, please create a Slock as steps below:
+
+[Create new Slock that assigned by Slock.it Cloud]
+1. Open Slock.it App and go to "Menu"=>"Sharing"=>"Sharing". 
+2. Click "+" and select "Slocks"
+3. Select a wallet account which is associated with the Slock.
+4. Select "slockbook"
+5. Choose one of properties listed on the screen, and complete the Slock creation. 
+6. Now you can see your new Slock on "Sharing" screen. 
+
+[Map Slock.it Cloud on Slock]
 1. Open Slock.it App and go to "Menu"=>"Sharing"=>"Access". 
 2. Select the added device on the list. If there is no devices, unlock the wallet first. 
 3. Click "ASSIGN A SLOCK"

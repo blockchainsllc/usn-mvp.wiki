@@ -1,1 +1,1 @@
-**_Attention: This wiki is for the Slock.it Alpha Tester Program. Alpha testers will receive access to the mobile app. If you are using a public release of the Slock.App please refer to the correct wiki._**
+###  This wiki is for the Slock.it Alpha Tester Program. Only testers will receive access to the mobile app. If you are using a public release of the Slock.it app please refer to the correct wiki.

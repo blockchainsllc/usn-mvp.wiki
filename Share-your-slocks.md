@@ -53,8 +53,8 @@ Those are the devices we tested:
 
 ### Slock.it Cloud Setup
 **[Precondition]**
-- Device Setup for Slock.it Cloud is completed. Please find details in
-[Instructions](https://github.com/slockit/usn-mvp/wiki/Share-your-slocks#slockit-cloud).
+- Device Setup for Slock.it Cloud is completed. Please find details on
+device instructions page([Nuki Smart Lock](Nuki-Smart-Lock), [TP-Link HS100](TP-Link-Smart-Plugs-Setup)).
 
 **Create new Cloud Access**
 1. Launch Slock.it App and open "Menu"=>"Sharing"=>"Access" screen. 

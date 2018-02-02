@@ -51,4 +51,34 @@ Those are the devices we tested:
 - [Nuki Smart Lock](Nuki-Smart-Lock)
 - [TP-Link HS100](TP-Link-Smart-Plugs-Setup)
 
-### How to share
+### Precondition 
+- Device Setup for Slock.it Cloud is completed
+[Instructions](https://github.com/slockit/usn-mvp/wiki/Share-your-slocks#slockit-cloud)
+
+### Slock.it Cloud Setup
+
+** Create new Slock that assigned by Slock.it Cloud **
+1. Open Slock.it App and go to "Menu"=>"Sharing"=>"Sharing". 
+2. Click "+" and select "Slocks"
+3. Select a wallet account which is associated with the Slock.
+4. Select "slockbook"
+5. Choose one of properties listed on the screen, and complete the Slock creation. 
+6. Now you can see your new Slock on "Sharing" screen. 
+
+** Create new Cloud Access **
+1. Open Slock.it App and go to "Menu"=>"Sharing"=>"Access". 
+2. Click "+" and select "Slock.it Cloud"
+3. Select a wallet account which is associated with the Slock.it Cloud.
+4. Select one of Available Providers
+5. Proceed the authentication process of selected provider.
+6. Now you can see your own devices on "Access" screen.
+
+** How to test controlling the device **
+Firstly the Cloud Access that added have to be mapped on a Slock in order to test actions(e.g, lock, unlock) of the added Cloud Access.
+1. Open Slock.it App and go to "Menu"=>"Sharing"=>"Access". 
+2. Select the added device on the list. If there is no devices, unlock the wallet first. 
+3. Click "ASSIGN A SLOCK"
+4. Select a Slock on the list to map.
+5. Click "CONFIRM MAPPING"
+
+Now go to "Menu"=>"Sharing"=>"Sharing", and select the Slock that you mapped the Slock.it Cloud. Click a button at the bottom of screen (e.g, "UNLOCK", "LOCK") to check if your device is controlled by Slock.it App. 

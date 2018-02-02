@@ -10,6 +10,7 @@ In order to watch, read or even call function in the contracts, you can use the 
 
 **Important**: Make sure you node is synced with the kovan-network! 
 
+But in all cases you will always need the ABI and the contract address (which you will find below)
 
 ## Overview
 

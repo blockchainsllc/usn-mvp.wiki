@@ -8,11 +8,11 @@ For now, a coffee machine is rentable hourly or daily in the Slock.it app. It is
 
 First, search nearby coffee machines in the **Discover** screen. After choosing one, start the renting processes by selecting **Rent** on the bottom. Select the desired time spam and select **Rent** again. Check the selected time and wallet and proceed to **Rent Now**. After the app works its magic, **View Object** to gain control of the coffee machine. It can be **turned on and off** freely during the time selected and will automatically turn off and returned after the time is up. The rental can be canceled prematurely by choosing **Return** on the coffee machine screen.
 
-[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-1.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-1.png)
-[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-2.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-2.png)
+[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-1.png" width="300">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-1.png)
+[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-2.png" width="300">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-2.png)
 
-[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-3.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-3.png)
-[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-4.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-4.png)
+[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-3.png" width="300">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-3.png)
+[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-4.png" width="300">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-4.png)
 
-[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-5.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-5.png)
-[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-6.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-6.png)
+[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-5.png" width="300">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-5.png)
+[<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-6.png" width="300">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-6.png)

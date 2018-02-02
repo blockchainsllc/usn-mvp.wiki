@@ -51,11 +51,10 @@ Those are the devices we tested:
 - [Nuki Smart Lock](Nuki-Smart-Lock)
 - [TP-Link HS100](TP-Link-Smart-Plugs-Setup)
 
-### Precondition 
+### Slock.it Cloud Setup
+**[Precondition]**
 - Device Setup for Slock.it Cloud is completed. Please find details in
 [Instructions](https://github.com/slockit/usn-mvp/wiki/Share-your-slocks#slockit-cloud).
-
-### Slock.it Cloud Setup
 
 **Create new Cloud Access**
 1. Launch Slock.it App and open "Menu"=>"Sharing"=>"Access" screen. 
@@ -67,7 +66,7 @@ Those are the devices we tested:
 
 **How to test controlling the device**
 
-The Cloud Access that added have to be mapped on a Slock in order to test actions(e.g, lock, unlock) of the added Cloud Access.
+The Cloud Access you added have to be mapped on a Slock in order to test actions(e.g, lock, unlock) of the physical device.
 If there is not any Slocks on "Sharing" screen, please create a Slock as steps below:
 
 [Create new Slock that assigned by Slock.it Cloud]

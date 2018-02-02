@@ -10,7 +10,9 @@ First, search nearby coffee machines in the **Discover** screen. After choosing 
 
 [<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-1.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-1.png)
 [<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-2.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-2.png)
+
 [<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-3.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-3.png)
 [<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-4.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-4.png)
+
 [<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-5.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-5.png)
 [<img src="https://github.com/slockit/usn-mvp/blob/develop/images/rent-6.png" width="100">](https://github.com/slockit/usn-mvp/blob/develop/images/rent-6.png)

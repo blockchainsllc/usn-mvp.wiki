@@ -57,7 +57,7 @@ Note: Lockitron provides "Virtual Device" which enable you to test Slock.it Clou
 ### Slock.it Cloud Setup
 **[Precondition]**
 - Device Setup for Slock.it Cloud is completed. Please find details on
-device instructions page([Nuki Smart Lock](Nuki-Smart-Lock), [TP-Link HS100](TP-Link-Smart-Plugs-Setup)).
+device instructions page([Nuki Smart Lock](Nuki-Smart-Lock), [TP-Link HS100](TP-Link-Smart-Plugs-Setup), etc).
 
 **Create new Cloud Access**
 1. Launch Slock.it App and open "Menu"=>"Sharing"=>"Access" screen. 

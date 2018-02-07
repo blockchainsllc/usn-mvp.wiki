@@ -1,4 +1,4 @@
-This Page describes, how to set up the raspberry pi, which acts as access-control for other devices.
+Setting up the Slock.it Pi can be done in two major steps: the raspberry pi configuration and app discovery. Configuration can be resumed in burning a custom firmware into a sd-card, inserting it into the raspberry pi and powering it up. The discovery involves finding the pi on your local wifi network, claiming your ownership of it and finally adding a new slock. In-app experience should make the last very easy and comfortable.
 
 ## Requirements
 

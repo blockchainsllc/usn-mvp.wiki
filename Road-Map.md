@@ -53,4 +53,5 @@
 - Deposit-Handling (incl. Disputemanagement)
 - Support for Bluetooth (offchain-messaging) and other Protocols for Action-Messages
 - Browser-Version available
-
+- Invoice-Service
+- Identity-Management (with uPort and keyBase)

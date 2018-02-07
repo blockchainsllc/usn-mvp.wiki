@@ -21,6 +21,36 @@
 - easy Access-Solution 
 - Support for NUKI
 - Support for TP-Link
+- Support for Lockitron
 
 
+
+## Phase 2 : BETA Mid 2018
+
+### Features
+#### Slock.it App 
+- Enhanced Filter + optimized Welcome
+- uPort Integration
+- support for Multisigs
+- FIAT-Payment 
+- publicy available
+
+#### Slock.it Pi
+- zwave and zigbee-support
+- security audit
+
+#### Slock.it Cloud
+- Support for IFTTTT
+- Support for Danalock
+- more providers to come ;-) 
+
+
+## Phase 3 : LIVE END of 2018
+
+### Features
+#### Slock.it App 
+- support for keyBase
+- Deposit-Handling (incl. Disputemanagement)
+- Support for Bluetooth (offchain-messaging) and other Protocols for Action-Messages
+- Browser-Version available
 

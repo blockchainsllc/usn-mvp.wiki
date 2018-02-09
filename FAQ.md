@@ -1,6 +1,6 @@
 ### Where can I get the app?
 
-The app is for alpha testers in the mvp program only for now. To be part of it first fill in the [mvp program form](https://docs.google.com/forms/d/e/1FAIpQLScnsMrduVaImF1g9nRMkTnkO4svTbVKY_a-6FV71bdTF_0_UQ/viewform), then join the [Slock.it slack](slockit-community.slack.com). We will send you an invite to install and test it.
+The app is for alpha testers in the mvp program only for now. To be part of it first fill in the [mvp program form](https://docs.google.com/forms/d/e/1FAIpQLScnsMrduVaImF1g9nRMkTnkO4svTbVKY_a-6FV71bdTF_0_UQ/viewform), then join the [Slock.it slack](https://join.slack.com/t/slockit-community/shared_invite/enQtMzA4Mjg1MzAxOTA5LWYyNWVhNzQzOGI4MjMzZDgzYWE2NTMzMWEwMjU1NGJkYThmMTMzODBmODI3ZGUwYTMyYzEyMDhmMmJhZGNmNGU). We will send you an invite to install and test it.
 
 ### Are the source codes public?
 

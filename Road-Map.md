@@ -30,7 +30,7 @@
 ### Features
 #### Slock.it App 
 - Enhanced Filter + optimized Welcome
-- uPort Integration
+- IdentityManagement (uPort Integration )
 - support for Multisigs
 - FIAT-Payment 
 - publicy available
@@ -54,4 +54,5 @@
 - Support for Bluetooth (offchain-messaging) and other Protocols for Action-Messages
 - Browser-Version available
 - Invoice-Service
-- Identity-Management (with uPort and keyBase)
+- Identity-Management (keyBase)
+- Insurance API

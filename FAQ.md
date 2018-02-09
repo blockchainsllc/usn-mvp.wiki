@@ -13,4 +13,4 @@ As soon as you have [imported or created your wallet](https://github.com/slockit
 Thank you for helping us improving the slock.it App. Please write a [new issue](https://github.com/slockit/usn-mvp/issues) here in GitHub, we are happy to implement changes.
 
 ### I have troubles getting started or using the app. Where can I get support?
-Please join our [slack channel](https://slockit-community.slack.com) and ask questions there.
+Please join our [slack channel](https://join.slack.com/t/slockit-community/shared_invite/enQtMzA4Mjg1MzAxOTA5LWYyNWVhNzQzOGI4MjMzZDgzYWE2NTMzMWEwMjU1NGJkYThmMTMzODBmODI3ZGUwYTMyYzEyMDhmMmJhZGNmNGU) and ask questions there.

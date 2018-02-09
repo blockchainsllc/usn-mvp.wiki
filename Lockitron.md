@@ -14,3 +14,6 @@ Follow the instructions on the Lockitron app to set it up.
 After having full control over it, access the Lockitron [API website](https://api.lockitron.com/) and create an account. 
 
 With the account, go to "Your Apps" in the top right, create a new App, then copy the details into the Slock.it app configuration form.
+
+### NOTE:
+Lockitron's user authorization expires in 3 months. Currently we are preparing an access token renewal interface. 

@@ -1,3 +1,5 @@
+we have just started with our first working version. But a lot of features are still ahaead before users are able to enjoy the full service. This is our roadmap:
+
 ## Phase 1 : MVP January 2018
 
 ### Features

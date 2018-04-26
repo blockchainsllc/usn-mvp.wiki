@@ -16,4 +16,4 @@ After having full control over it, access the Lockitron [API website](https://ap
 With the account, go to "Your Apps" in the top right, create a new App, then copy the details into the Slock.it app configuration form.
 
 ### NOTE:
-Lockitron's user authorization expires in 3 months. Currently we are preparing an access token renewal interface. 
+Lockitron's user authorization expires in 3 months. E-mail notification will be delivered to e-mail address 15 days before it expires, so please renew Lockitron's authorization using Slock.it App again.

@@ -51,6 +51,7 @@ Those are the devices we tested:
 - [Nuki Smart Lock](Nuki-Smart-Lock)
 - [TP-Link HS100](TP-Link-Smart-Plugs-Setup), EXPERIMENTAL
 - [Lockitron](Lockitron), EXPERIMENTAL
+- [E-Mail](E-Mail)
 
 Note: Lockitron provides "Virtual Device" which enable you to test Slock.it Cloud without physical device. 
 

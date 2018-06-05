@@ -53,6 +53,7 @@ Those are the devices we tested:
 - [Lockitron](Lockitron), EXPERIMENTAL
 - [nello](nello)
 - [SESAME](SESAME)
+- [Bosch indego](Bosch-indego)
 - [E-Mail](E-Mail)
 
 Note: Lockitron provides "Virtual Device" which enable you to test Slock.it Cloud without physical device. 

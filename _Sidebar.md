@@ -17,6 +17,15 @@
 
 [Roadmap](Road-Map)
 
+# **Supported Devices** 
+
+[Nuki Smart Lock](Nuki-Smart-Lock)
+[TP-Link HS100](TP-Link-Smart-Plugs-Setup), EXPERIMENTAL
+[Lockitron](Lockitron), EXPERIMENTAL
+[nello](nello)
+[SESAME](SESAME)
+[E-Mail](E-Mail)
+
 # **Support** 
 
 [F.A.Q.](FAQ)

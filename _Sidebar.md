@@ -33,6 +33,8 @@
 
 [E-Mail](E-Mail)
 
+[IFTTT](IFTTT)
+
 # **Support** 
 
 [F.A.Q.](FAQ)

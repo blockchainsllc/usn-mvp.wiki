@@ -21,12 +21,14 @@ The Slock.it platform enables sharing of anything that can be remotely controlle
 Blockchains can store data but it is expensive and suited for media and metadata. To search and index the metadata used to populate the Slocks in the app and integrate with smart device's cloud the Slock.it cloud was created. As an alternative to the centralized Slock.it cloud, we provide the Slock.it Pi image that can be used in [raspberry pi](https://www.raspberrypi.org/).
 
 ## Slock.it Pi 
-It is a [raspberry pi](https://www.raspberrypi.org/) version 3, with a firmware provided by us. [Download the firmware here](https://mvp.slock.it/download/usn-image-raspian.zip) and proceed to [installing](https://github.com/slockit/usn-mvp/wiki/Set-up-the-Slock.it-Pi) it.
+It is a [raspberry pi](https://www.raspberrypi.org/) version 3. 
 
-This [firmware](https://mvp.slock.it/download/usn-image-raspian.zip) provides the following components: 
+This contains the following components: 
 - Ethereum client, [Parity](https://www.parity.io), that connects it to the blockchain.
 - Home automation system, [Home-Assistant](https://home-assistant.io), for accessing smart devices.
 - USN-Access-Control, Slock.it's special sauce, manages bookings and handles user requests.
+
+For the firmware, please contact us directly. (mvp@slock.it)
 
 If full decentralization and autonomy is your cup of tea follow the [Slock.it Pi setup](Set-up-the-Slock.it-Pi) guide.
 

@@ -82,15 +82,17 @@ If there is not any Slocks on "Sharing" screen, please create a Slock as steps b
 1. Launch Slock.it App and open "Menu"=>"Sharing"=>"Sharing" screen. 
 2. Click "+" and select "Slocks"
 3. Select a wallet account which is associated with the Slock.
-4. Select "slockbook"
-5. Choose one of properties listed on the screen, and complete the Slock creation. 
+4. Select a contract name. 
+5. Complete steps and create Slock. 
 6. Now you can see your new Slock on "Sharing" screen. 
 
 [Map Slock.it Cloud on Slock]
 1. Launch Slock.it App and open "Menu"=>"Sharing"=>"Access" screen. 
-2. Select the added device on the list. If there is no devices, unlock the wallet first. 
+2. Select the added device on the list. If there is no devices, unlock the wallet first.  
 3. Click "ASSIGN A SLOCK"
 4. Select a Slock on the list to map.
 5. Click "CONFIRM MAPPING"
 
 Now open "Menu"=>"Sharing"=>"Sharing" screen, and select the Slock that you mapped the Slock.it Cloud. Click a button at the bottom of screen (e.g, "UNLOCK", "LOCK") to check that your device is controlled by Slock.it App. 
+
+If you want to share your slock on USN, set searchable & rentable properties true via edit properties screen.
